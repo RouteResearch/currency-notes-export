@@ -6,8 +6,8 @@ running record of how Route's methodology has evolved, release by release,
 for media owners, agencies and advertisers who plan and trade against Route
 data.
 
-`index.html` is a single self-contained page (no external files). A push to
-`main` publishes it to the Route website automatically.
+`index.html` is a single self-contained page; its only outside resource is
+Google Fonts. A push to `main` publishes it to the Route website.
 
 **Don't edit `index.html` here.** It is generated from Route's internal
 release data each quarter and replaced as a whole; changes made here would
